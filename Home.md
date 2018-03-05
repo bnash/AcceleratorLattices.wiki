@@ -9,4 +9,4 @@ We have lattice files for many different tracking codes, including
 * Tracy
 * Beta
 
-More details on tracking codes is available on the Wikipedia page here[here](https://en.wikipedia.org/wiki/Accelerator_physics_codes)
+More details on tracking codes is available on the Wikipedia page [here](https://en.wikipedia.org/wiki/Accelerator_physics_codes)
