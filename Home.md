@@ -3,7 +3,7 @@ This contains lattice files for many of the world's accelerators and storage rin
 
 We have lattices for
 
-* [Australian Synchrotron]
+* [Australian Synchrotron](https://github.com/bnash/AcceleratorLattices/wiki/Australian-Synchrotron)
 * [Advanced Light Source]
 * [ALBA]
 * [ANKA]
