@@ -6,8 +6,8 @@ We have lattices for
 * [Australian Synchrotron](https://github.com/bnash/AcceleratorLattices/wiki/Australian-Synchrotron)
 * [Advanced Light Source](https://github.com/bnash/AcceleratorLattices/wiki/Advanced-Light-Source)
 * [ALBA](https://github.com/bnash/AcceleratorLattices/wiki/Alba)
-* [ANKA]
-* [APS]
+* [ANKA](https://github.com/bnash/AcceleratorLattices/wiki/Anka)
+* [APS](https://github.com/bnash/AcceleratorLattices/wiki/Advanced-Photon-Source)
 * [Astrid]
 * [Canadian Light Source]
 * [Candle]
