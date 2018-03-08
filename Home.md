@@ -8,9 +8,9 @@ We have lattices for
 * [ALBA](https://github.com/bnash/AcceleratorLattices/wiki/Alba)
 * [ANKA](https://github.com/bnash/AcceleratorLattices/wiki/Anka)
 * [APS](https://github.com/bnash/AcceleratorLattices/wiki/Advanced-Photon-Source)
-* [Astrid]
+* [Astrid](https://github.com/bnash/AcceleratorLattices/wiki/Astrid)
 * [Canadian Light Source]
-* [Candle]
+* [Candle](https://github.com/bnash/AcceleratorLattices/wiki/Candle)
 * [Diamond]
 * [Elettra]
 * [ESRF]
