@@ -9,6 +9,7 @@ We have lattices for
 
 [FFAG](https://github.com/bnash/AcceleratorLattices/wiki/FFAG)
 
+[[Nuclear physics accelerators](https://github.com/bnash/AcceleratorLattices/wiki/Nuclear-physics-accelerators)
 
 We have lattice files for many different tracking codes, including 
 * [AT](https://github.com/bnash/AcceleratorLattices/tree/master/AT)
