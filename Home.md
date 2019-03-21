@@ -3,10 +3,9 @@ This contains lattice files for many of the world's accelerators and storage rin
 
 We have lattices for
 
-[Synchrotron light sources]
+[Synchrotron light sources](https://github.com/bnash/AcceleratorLattices/wiki/Synchrotron-light-sources)
 
 [Colliders]
-
 
 
 We have lattice files for many different tracking codes, including 
