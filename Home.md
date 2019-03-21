@@ -7,6 +7,8 @@ We have lattices for
 
 [Colliders](https://github.com/bnash/AcceleratorLattices/wiki/Colliders)
 
+[FFAG](https://github.com/bnash/AcceleratorLattices/wiki/FFAG)
+
 
 We have lattice files for many different tracking codes, including 
 * [AT](https://github.com/bnash/AcceleratorLattices/tree/master/AT)
