@@ -5,7 +5,7 @@ We have lattices for
 
 [Synchrotron light sources](https://github.com/bnash/AcceleratorLattices/wiki/Synchrotron-light-sources)
 
-[Colliders]
+[Colliders](https://github.com/bnash/AcceleratorLattices/wiki/Colliders)
 
 
 We have lattice files for many different tracking codes, including 
