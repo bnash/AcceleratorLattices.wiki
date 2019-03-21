@@ -13,10 +13,12 @@ We have lattices for
 
 We have lattice files for many different tracking codes, including 
 * [AT](https://github.com/bnash/AcceleratorLattices/tree/master/AT)
+* [Beta](https://github.com/bnash/AcceleratorLattices/tree/master/beta)
 * [Elegant](https://github.com/bnash/AcceleratorLattices/tree/master/Elegant)
 * [MADX](https://github.com/bnash/AcceleratorLattices/tree/master/MADX)
 * [OPA](https://github.com/bnash/AcceleratorLattices/tree/master/OPA)
 * [Tracy](https://github.com/bnash/AcceleratorLattices/tree/master/Tracy)
-* [Beta](https://github.com/bnash/AcceleratorLattices/tree/master/beta)
+* [Zgoubi](https://github.com/bnash/AcceleratorLattices/tree/master/Zgoubi)
+
 
 More details on tracking codes is available on the Wikipedia page [here](https://en.wikipedia.org/wiki/Accelerator_physics_codes)
