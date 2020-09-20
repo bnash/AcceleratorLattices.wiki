@@ -7,7 +7,7 @@ We have lattices for
 
 [Colliders](https://github.com/bnash/AcceleratorLattices/wiki/Colliders)
 
-[FFAG](https://github.com/bnash/AcceleratorLattices/wiki/FFAG)
+[FFA](https://github.com/bnash/AcceleratorLattices/wiki/FFAG)
 
 [Nuclear physics accelerators](https://github.com/bnash/AcceleratorLattices/wiki/Nuclear-physics-accelerators)
 
